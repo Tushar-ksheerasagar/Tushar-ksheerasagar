@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Tushar%20Ksheerasagar&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=B.Tech%20CSE%20%40%20PES%20University%20%E2%80%83%7C%E2%80%83%20Builder%20%E2%80%83%7C%E2%80%83%20AI%20Enthusiast&descAlignY=58&descSize=16&animation=fadeIn" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Tushar%20Ksheerasagar&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Data%20Engineering%20%7C%20Fintech%20%7C%20AI%20%E2%80%83%C2%B7%E2%80%83%20B.Tech%20CSE%20%40%20PES%20University&descAlignY=58&descSize=16&animation=fadeIn" />
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=800&color=7C3AED&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=70&lines=Building+AI-Powered+Full-Stack+Systems+%F0%9F%A4%96;Distributed+Systems+%7C+RAG+Pipelines+%7C+REST+APIs+%F0%9F%9A%80;Actively+Seeking+SWE+Opportunities+%F0%9F%92%BC)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=800&color=7C3AED&center=true&vCenter=true&multiline=true&repeat=true&width=750&height=70&lines=Data+Engineering+%7C+ETL+Pipelines+%7C+SQL+at+Scale+%F0%9F%93%A6;Fintech+%7C+Quant+Analytics+%7C+Indian+Equity+Markets+%F0%9F%93%88;AI-Powered+Backends+%7C+RAG+%7C+LLM+Integration+%F0%9F%A4%96;Actively+Seeking+Data+%2F+SWE+Engineering+Internships+%F0%9F%9A%80)](https://git.io/typing-svg)
 
 <br/>
 
@@ -28,18 +28,32 @@ class Tushar:
     degree     = "B.Tech Computer Science Engineering"
     batch      = "2023 – 2027"
     roll       = "PES2UG23CS658"
-    
+
     focus      = [
-        "Full-Stack Development",
-        "AI / ML Applications",
-        "Distributed Systems & Consensus Protocols",
-        "RAG Pipelines & LLM Integration"
+        "Data Engineering — ETL Pipelines, SQL at Scale, Feature Stores",
+        "Fintech — Quant Analytics, Portfolio Risk, NSE/BSE Market Data",
+        "AI / ML — RAG Pipelines, LLM Integration, Forecasting Models",
+        "Distributed Systems — Consensus Protocols, Fault Tolerance",
     ]
-    
-    currently  = "Open to SWE / Backend / AI Engineering Internships 🚀"
+
+    interested_in = [
+        "Market microstructure & algorithmic signal research",
+        "Real-time financial data pipelines",
+        "ML feature engineering for time-series & equity markets",
+    ]
+
+    currently  = "Open to Data Engineering / SWE / AI Internships 🚀"
 ```
 
-> Motivated CS student with hands-on experience in Python-driven backend systems, SQL-backed applications, and AI-integrated analytics tools. I build things that span REST APIs, distributed consensus protocols, and financial analytics — and I care about making them reliable, secure, and fast.
+> CS student at PES University with a focus on **data engineering and fintech**. I've built production-grade ETL pipelines over 100K+ row financial datasets, designed SQL-backed feature stores for ML models, and shipped AI-integrated investment analytics for Indian equity markets. Fascinated by how structured data pipelines and quantitative methods unlock insight in financial systems — from market microstructure to portfolio risk.
+
+<div align="center">
+
+| 📦 Data Engineering | 📈 Fintech | 🤖 AI / ML |
+|:---:|:---:|:---:|
+| ETL · Feature Pipelines · SQL at Scale | NSE/BSE · Portfolio Analytics · Quant Math | RAG · LLMs · Forecasting Models |
+
+</div>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" />
 
@@ -68,6 +82,16 @@ class Tushar:
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-CC2927?style=flat-square&logo=python&logoColor=white)
 ![Spring Data JPA](https://img.shields.io/badge/Spring%20Data%20JPA-6DB33F?style=flat-square&logo=spring&logoColor=white)
+
+### 📦 &nbsp;Data Engineering & Analytics
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![yfinance](https://img.shields.io/badge/yfinance-6366F1?style=flat-square&logo=python&logoColor=white)
+![ETL Pipelines](https://img.shields.io/badge/ETL%20Pipelines-0EA5E9?style=flat-square&logoColor=white)
+![Feature Engineering](https://img.shields.io/badge/Feature%20Engineering-8B5CF6?style=flat-square&logoColor=white)
+![Time Series](https://img.shields.io/badge/Time%20Series-059669?style=flat-square&logoColor=white)
+![Point-in-Time Joins](https://img.shields.io/badge/Point--in--Time%20Joins-DC2626?style=flat-square&logoColor=white)
+![Rolling Aggregations](https://img.shields.io/badge/Rolling%20Aggregations-D97706?style=flat-square&logoColor=white)
 
 ### 🤖 &nbsp;AI / ML
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
@@ -180,6 +204,33 @@ Full-stack visitor management platform for student hostels.
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" />
 
+## 💹 &nbsp;Fintech & Data Engineering Interests
+
+> *"Financial markets are the world's largest, noisiest, most valuable dataset — and data engineering is what makes them legible."*
+
+I'm drawn to the intersection of **data systems and capital markets**. My projects have involved building full ETL pipelines over live NSE/BSE feeds, designing leakage-free feature pipelines for ML models trained on financial time-series, and shipping quant analytics tools that compute Sharpe ratios, Beta, drawdown, and sector concentration in real time.
+
+What keeps me engaged in this space:
+
+- 🏗️ **Data pipeline design** — handling deduplication, type casting, scheduled refreshes, and fault-tolerant feed fallbacks at the data ingestion layer
+- 📐 **Quantitative feature engineering** — point-in-time joins, backward as-of joins, rolling aggregations that don't leak future information
+- 📊 **Market microstructure** — how tick data, volume, and macro feeds interact at different time horizons
+- 🔁 **ML signal research** — IC-weighted consensus signals, directional accuracy benchmarking across model families (ResNet-GLU, LightGBM, XGBoost)
+- 💬 **AI-augmented analytics** — using LLMs to surface plain-English summaries over structured quant outputs
+
+<div align="center">
+
+![NSE/BSE](https://img.shields.io/badge/NSE%20%2F%20BSE-Data-1D4ED8?style=flat-square&logoColor=white)
+![Quant Analytics](https://img.shields.io/badge/Quant%20Analytics-7C3AED?style=flat-square&logoColor=white)
+![Portfolio Risk](https://img.shields.io/badge/Portfolio%20Risk-059669?style=flat-square&logoColor=white)
+![Time Series ML](https://img.shields.io/badge/Time%20Series%20ML-DC2626?style=flat-square&logoColor=white)
+![Market Microstructure](https://img.shields.io/badge/Market%20Microstructure-D97706?style=flat-square&logoColor=white)
+![ETL at Scale](https://img.shields.io/badge/ETL%20at%20Scale-0EA5E9?style=flat-square&logoColor=white)
+
+</div>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" />
+
 ## 📊 &nbsp;GitHub Stats
 
 <div align="center">
@@ -228,9 +279,9 @@ Full-stack visitor management platform for student hostels.
 
 <div align="center">
 
-### 💼 &nbsp;Open to SWE / Backend / AI Engineering Internships
+### 💼 &nbsp;Open to Data Engineering · Fintech · SWE Internships
 
-*Feel free to reach out — I respond fast.*
+*Especially interested in roles involving financial data pipelines, quant analytics, or ML infrastructure. I respond fast.*
 
 [![Email Me](https://img.shields.io/badge/Email%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ksheerasagartushar@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tushar-ksheerasagar-844776283/)
