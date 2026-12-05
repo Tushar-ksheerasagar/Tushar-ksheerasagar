@@ -135,7 +135,7 @@ A production-grade investment analytics SPA for NSE/BSE markets with real-time y
 | ⚡ Performance | In-memory TTL cache for yfinance data to cut redundant API calls |
 | ✅ Testing | Full automated pytest suite with SQLite overrides for isolated test runs |
 
-[![View Repository](https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tushar-ksheerasagar)
+[![View Repository](https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tushar-ksheerasagar/AI_PORTFOLIO-ANALYZER)
 
 </details>
 
@@ -177,7 +177,7 @@ A ground-up implementation of the RAFT consensus protocol for a real-time collab
 | 🔒 Integrity | SHA-256 block hashing on the replication log |
 | ✅ Testing | Automated pytest integration suite for failover correctness |
 
-[![View Repository](https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tushar-ksheerasagar)
+[![View Repository](https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tushar-ksheerasagar/Mini-RAFT)
 
 </details>
 
@@ -271,7 +271,7 @@ What keeps me engaged in this space:
 
 | Degree | Institution | Year | Score |
 |---|---|---|---|
-| B.Tech — Computer Science Engineering | PES University, Bangalore | 2023 – 2027 | — |
+| B.Tech — Computer Science Engineering | PES University, Bangalore | 2023 – 2027 |
 | Class XII | Sri Devika PUC, Ranebennur | 2021 – 2023 | 88% |
 | Class X | Om Public School, Ranebennur | 2021 | 83.8% |
 
