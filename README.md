@@ -11,7 +11,7 @@
 [![Email](https://img.shields.io/badge/ksheerasagartushar%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ksheerasagartushar@gmail.com)
 [![GitHub](https://img.shields.io/badge/Tushar--ksheerasagar-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tushar-ksheerasagar)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tushar-ksheerasagar-844776283/)
-[![Phone](https://img.shields.io/badge/%2B91--6363307141-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+916363307141)
+
 
 </div>
 
